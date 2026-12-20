@@ -4,7 +4,7 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/e2e.yml':
-        - 'actions/checkout@v4.2.2'
+        - 'actions/checkout@v4.4.0'
         - 'docker/build-push-action@v6.19.2'
         - 'docker/setup-buildx-action@v3.12.0'
     '.github/workflows/format.yml':
@@ -19,11 +19,6 @@ workflows:
         - 'pnpm/setup@v2.0.2'
         - 'softprops/action-gh-release@v2.6.2'
 dependencies:
-    'actions/checkout@v4.2.2':
-        ref: 'v4.2.2'
-        commit: 'sha1-11bd71901bbe5b1630ceea73d27597364c9af683'
-        owner_id: 44036562
-        repo_id: 197814629
     'actions/checkout@v4.4.0':
         ref: 'v4.4.0'
         commit: 'sha1-11d5960a326750d5838078e36cf38b85af677262'
