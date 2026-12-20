@@ -73,7 +73,7 @@
     "@eslint/js": "10.0.1",
     "@mariozechner/pi-ai": "^0.73.1",
     "@types/node": "26.6.6",
-    "@vitest/coverage-v8": "5.1.0",
+    "@vitest/coverage-v8": "5.1.2",
     "eslint": "10.15.0",
     "eslint-config-prettier": "10.1.8",
     "git-cliff": "^2.14.2",
@@ -84,7 +84,7 @@
     "typebox": "^1.4.7",
     "typescript": "^6.0.3",
     "typescript-eslint": "8.72.2",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   },
   "lint-staged": {
     "*.{ts,js,mjs,cjs,json}": [
